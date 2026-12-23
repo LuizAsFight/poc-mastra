@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.mastra/
+dist/
+docs/specs/
+docs/plans/
+.evidence/
+*.log
