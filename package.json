@@ -1,0 +1,43 @@
+{
+  "name": "poc-mastra",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "dev": "mastra dev",
+    "round": "tsx --env-file-if-exists=.env src/cli.ts round",
+    "triage": "tsx --env-file-if-exists=.env src/cli.ts triage",
+    "approve": "tsx --env-file-if-exists=.env src/cli.ts approve",
+    "edit": "tsx --env-file-if-exists=.env src/cli.ts edit",
+    "reject": "tsx --env-file-if-exists=.env src/cli.ts reject",
+    "report": "tsx --env-file-if-exists=.env src/cli.ts report",
+    "promote": "tsx --env-file-if-exists=.env src/cli.ts promote",
+    "eval": "tsx --env-file-if-exists=.env src/cli.ts eval",
+    "baseline": "tsx --env-file-if-exists=.env src/cli.ts baseline",
+    "reindex": "tsx --env-file-if-exists=.env src/cli.ts reindex",
+    "draft": "tsx --env-file-if-exists=.env src/cli.ts draft"
+  },
+  "dependencies": {
+    "@mastra/core": "1.91.0",
+    "@mastra/loggers": "1.3.12",
+    "@mastra/mcp": "2.13.2",
+    "@mastra/memory": "1.45.0",
+    "@mastra/observability": "1.25.3",
+    "@mastra/pg": "1.41.1",
+    "@openrouter/ai-sdk-provider": "3.1.0",
+    "ai": "^7.1.18",
+    "pg": "8.23.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@types/node": "26.6.12",
+    "@types/pg": "8.23.1",
+    "mastra": "1.44.1",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vitest": "5.1.2"
+  }
+}
